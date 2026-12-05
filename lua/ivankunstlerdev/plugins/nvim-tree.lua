@@ -64,9 +64,9 @@ vim.schedule(function()
     link = "Whitespace",
   })
 
-  if vim.fn.argc() == 0 then
-    vim.cmd("NvimTreeOpen")
-  end
+  -- if vim.fn.argc() == 0 then
+  --   vim.cmd("NvimTreeOpen")
+  -- end
 end)
 
 -- vim.schedule(function()

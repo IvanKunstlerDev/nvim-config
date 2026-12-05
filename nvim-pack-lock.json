@@ -75,6 +75,10 @@
       "rev": "ec309a0eaff6ea967e58c275996155ab5c16938d",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
+    "oil.nvim": {
+      "rev": "b01b38ee78db96404c139f6c8f50a44be55fe66e",
+      "src": "https://github.com/stevearc/oil.nvim"
+    },
     "one_monokai.nvim": {
       "rev": "068ab8aa4c2a3daae6ebadbe1c077e75bddeda0b",
       "src": "https://github.com/cpea2506/one_monokai.nvim"

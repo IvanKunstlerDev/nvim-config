@@ -22,6 +22,7 @@ vim.pack.add({
   gh("nvim-tree/nvim-web-devicons"),
   gh("ibhagwan/fzf-lua"),
   gh("nvim-tree/nvim-tree.lua"),
+  gh("stevearc/oil.nvim"),
   gh("vague-theme/vague.nvim"),
   gh("ahlaulhee/paradise.nvim"),
   gh("stevearc/conform.nvim"),
