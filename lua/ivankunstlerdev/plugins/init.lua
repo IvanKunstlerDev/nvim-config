@@ -1,4 +1,4 @@
-require("ivankunstlerdev.plugins.vague")
+require("ivankunstlerdev.plugins.paradise")
 require("ivankunstlerdev.plugins.fzf")
 require("ivankunstlerdev.plugins.lazydev")
 require("ivankunstlerdev.plugins.blink")

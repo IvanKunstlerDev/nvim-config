@@ -75,10 +75,18 @@
       "rev": "ec309a0eaff6ea967e58c275996155ab5c16938d",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
+    "one_monokai.nvim": {
+      "rev": "068ab8aa4c2a3daae6ebadbe1c077e75bddeda0b",
+      "src": "https://github.com/cpea2506/one_monokai.nvim"
+    },
     "opencode.nvim": {
       "rev": "84eabfbe65a44f452ee302fe360cea9fd9939f31",
       "src": "https://github.com/nickjvandyke/opencode.nvim",
       "version": ">=0.0.0"
+    },
+    "paradise.nvim": {
+      "rev": "bf7d399f49b2ec523bc84a84965ba83cf2fc843a",
+      "src": "https://github.com/ahlaulhee/paradise.nvim"
     },
     "plenary.nvim": {
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",

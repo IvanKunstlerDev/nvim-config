@@ -1,4 +1,4 @@
-vim.lsp.enable({ "lua_ls", "vtsls", "tsc" })
+vim.lsp.enable({ "lua_ls", "vtsls", "tsc", "tailwindcss", "prismals", "jsonls" })
 
 local map = function(modes, keymap, fn, desc)
   vim.keymap.set(modes, keymap, fn, { desc = desc, noremap = true })

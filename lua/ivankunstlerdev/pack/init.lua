@@ -23,6 +23,7 @@ vim.pack.add({
   gh("ibhagwan/fzf-lua"),
   gh("nvim-tree/nvim-tree.lua"),
   gh("vague-theme/vague.nvim"),
+  gh("ahlaulhee/paradise.nvim"),
   gh("stevearc/conform.nvim"),
   gh("mfussenegger/nvim-lint"),
   gh("nvim-mini/mini.move"),

@@ -61,13 +61,26 @@ vim.api.nvim_create_autocmd("BufEnter", {
 
 vim.schedule(function()
   vim.api.nvim_set_hl(0, "NvimTreeWinSeparator", {
-    link = "Comment",
+    link = "Whitespace",
   })
 
   if vim.fn.argc() == 0 then
     vim.cmd("NvimTreeOpen")
   end
 end)
+
+-- vim.schedule(function()
+--   local normal_hl = vim.api.nvim_get_hl(0, { name = "Normal" })
+--   vim.api.nvim_set_hl(0, "NvimTreeWinSeparator", {
+--     link = "",
+--     bg = normal_hl.bg,
+--     fg = normal_hl.bg,
+--   })
+--
+--   if vim.fn.argc() == 0 then
+--     vim.cmd("NvimTreeOpen")
+--   end
+-- end)
 
 vim.keymap.set("n", "<leader>e", "<cmd>NvimTreeToggle<cr>", { desc = "File explorer" })
 vim.keymap.set(
